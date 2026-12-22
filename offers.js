@@ -55,7 +55,7 @@ function startVerification() {
     loadingVerification = false;
     deliveryStatus.textContent = 'Verification could not load. ' + fallback;
   };
-  script.onload = () => window.turnstile.ready(() => {
+  script.onload = () => {
     widgetId = window.turnstile.render('#verification', {
       sitekey: '0x4AAAAAAG8ILva7nxcIfrBz',
       action: 'enquiry',
@@ -63,7 +63,7 @@ function startVerification() {
       'error-callback': () => { deliveryStatus.textContent = 'Verification failed. ' + fallback; },
       'expired-callback': () => window.turnstile.reset(widgetId)
     });
-  });
+  };
   document.head.append(script);
 }
 
