@@ -6,15 +6,15 @@
 <title>Contact | AIbyML SG</title>
 <meta name="description" content="Prepare an advisory or partnership enquiry for AIbyML SG in Singapore.">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="home.css?v=practices-1">
+<link rel="stylesheet" href="home.css?v=delivery-2">
 <link rel="stylesheet" href="contact.css?v=office">
 <script src="navigation.js?v=2" defer></script>
 
-<script src="offers.js?v=practices-1" defer></script>
-<script src="contact.js?v=practices-1" defer></script>
+<script src="offers.js?v=delivery-2" defer></script>
+<script src="contact.js?v=delivery-2" defer></script>
 </head>
 <body id="top">
-<div style="text-align:center;background:#081940;color:white;padding:6px;font-size:14px">Website preview · Enquiries are disabled · <a style="text-decoration:underline" href="https://www.aibyml.sg/">Visit the live site ↗</a></div>
+<div style="text-align:center;background:#081940;color:white;padding:6px;font-size:14px">Website preview · <a style="text-decoration:underline" href="https://www.aibyml.sg/">Visit the live site ↗</a></div>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a href="./" aria-label="AIbyML SG home"><img src="assets/AIBYMLSG_primary_logo.png" width="1952" height="590" alt="AIbyML SG"></a>
@@ -48,7 +48,7 @@
 </section>
 <section class="brief" aria-labelledby="brief-title">
 <h2 id="brief-title">Prepare an enquiry</h2>
-<p class="notice">Preview only. Nothing is sent or saved by this site. Please leave out personal and confidential information.</p>
+<small>Send your enquiry here or email <a href="mailto:askus@aibyml.sg">askus@aibyml.sg</a>. Please omit confidential information. <a href="privacy.html">Privacy policy</a></small>
 <noscript>Enable JavaScript to preview your enquiry.</noscript>
 <label for="subject">What would you like to discuss?</label>
 <select id="subject">
@@ -68,7 +68,18 @@
 <div id="draft" hidden>
 <label for="message">Your draft</label>
 <textarea id="message" rows="7" readonly></textarea>
-<button id="copy" class="btn">Copy draft</button>
+<form id="send-form" method="post">
+<label for="sender">Name</label>
+<input id="sender" required autocomplete="name" maxlength="160" pattern=".*\S.*">
+<label for="reply">Email address</label>
+<input id="reply" type="email" required autocomplete="email" maxlength="254">
+<label for="organisation">Organisation</label>
+<input id="organisation" required autocomplete="organization" maxlength="160" pattern=".*\S.*">
+<label class="permission"><input type="checkbox" id="permission" required><span>I agree that AIbyML SG may use my details to respond to this enquiry. <a href="privacy.html" target="_blank" rel="noopener">Privacy policy ↗</a></span></label>
+<div id="verification"></div>
+<button class="btn" type="submit">Send enquiry →</button>
+</form>
+<div class="delivery"><a id="email-draft" href="mailto:askus@aibyml.sg">Open email app ↗</a><button id="copy" type="button">Copy draft</button></div>
 <small role="status" id="status"></small>
 </div>
 </section>

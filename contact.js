@@ -45,17 +45,10 @@ preview.onclick = () => {
   if (!context.reportValidity()) return;
   const date = timing.value.trim();
   message.value = ['Hello AIbyML SG,', 'I’d like to discuss ' + subject.selectedOptions[0].textContent.toLowerCase().replace(/\bai\b/g, 'AI') + '.', context.value.trim(), date && 'Decision deadline: ' + date].filter(Boolean).join('\n\n');
+  updateEmail();
   draft.hidden = false;
   preview.setAttribute('aria-expanded', 'true');
   preview.textContent = 'Hide preview ↑';
   message.focus();
-};
-document.querySelector('#copy').onclick = async () => {
-  try {
-    await navigator.clipboard.writeText(message.value);
-    feedback.textContent = 'Draft copied. Nothing has been sent.';
-  } catch {
-    message.select();
-    feedback.textContent = 'Copy the selected draft using your device’s copy command.';
-  }
+  startVerification();
 };

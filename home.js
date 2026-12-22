@@ -7,14 +7,15 @@ function showPrompt() {
   const [name, description, starter] = offers[topic.value];
   document.querySelector('#offer').textContent = name;
   document.querySelector('#prompt').textContent = description;
-  message.value = edits.get(name) ?? ('I’d like to discuss ' + name + ' with AIbyML SG.\n\n' + starter + '\n\nOur main constraint is…\nWe need a decision by…');
+  message.value = edits.get(name) ?? ('I’d like to discuss ' + name + ' with AIbyML SG.\n\n' + 'Here is my situation: ');
+  updateEmail();
 }
-message.oninput = () => edits.set(offers[topic.value][0], message.value);
+message.oninput = () => { edits.set(offers[topic.value][0], message.value); updateEmail(); };
 prepare.onclick = () => {
   draft.hidden = !draft.hidden;
   prepare.setAttribute('aria-expanded', String(!draft.hidden));
   prepare.textContent = draft.hidden ? 'Prepare an enquiry →' : 'Hide draft ↑';
-  if (!draft.hidden) message.focus();
+  if (!draft.hidden) { message.focus(); startVerification(); }
 };
 topic.onchange = showPrompt;
 showPrompt();

@@ -250,3 +250,17 @@ nav [aria-current=page]{color:var(--blue)}
  #services .grid{grid-template-columns:1fr}
  .leadership-band{align-items:start;flex-direction:column}
 }
+
+.delivery{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.delivery #copy{margin:0;background:white;border:1px solid var(--line);color:var(--blue);padding:12px;border-radius:8px;font-weight:bold}
+.brief small a{color:var(--blue);text-decoration:underline}
+.brief #status:empty{display:none}
+.brief{min-width:0}
+#send-form label{display:block;margin:16px 0 6px}
+#send-form input:not([type=checkbox]){width:100%;font:inherit;color:inherit;border:1px solid #8295b4;border-radius:6px;padding:10px}
+#send-form .permission{display:flex;align-items:flex-start;gap:10px;font-size:16px;font-weight:400;line-height:1.5;margin-bottom:16px}
+#send-form .permission input{width:18px;height:18px;flex:none;margin:3px 0 0;padding:0}
+#send-form a,.brief .delivery #email-draft{color:var(--blue);text-decoration:underline}
+#send-form button{margin-top:14px}
+#send-form button:disabled{opacity:.65;cursor:default}
+.brief #status{font-size:16px;font-weight:600;overflow-wrap:anywhere}
