@@ -1,0 +1,52 @@
+#practice-menu summary,main a:not(.btn){color:var(--blue)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.strategy{background:linear-gradient(115deg,#fafcff,#edf6ff 60%,#d7f7ff)}
+.back{display:inline-block;margin-bottom:34px;font-size:14px}
+
+.strategy .duo>div:first-child>p,.lead{font-size:var(--lead)}
+.duo h2{margin-bottom:22px}
+main .btn{margin-top:10px}
+.example,.briefing{border-radius:18px;padding:clamp(22px,3vw,44px)}
+.example{background:linear-gradient(135deg,#081944,#123595);color:white;box-shadow:0 18px 48px #0c347521}
+.example .label{color:#9eedff}
+.example h2{font-size:clamp(28px,2.6vw,40px)}
+main details{border-top:1px solid var(--line)}
+main summary{cursor:pointer;display:flex;align-items:center;gap:10px;padding:18px 0;font-weight:bold;line-height:1.35;list-style:none}
+main summary:after{content:"+";margin-left:auto;font-size:22px}
+main [open] summary:after{content:"−"}
+main details p{margin:0 0 20px;font-size:16px}
+.example details{border-color:#ffffff42}
+.example p{color:#e3f2ff}
+.example small{margin-left:auto;color:#80f5ff;font-size:13px;white-space:nowrap}
+.example summary:after{margin-left:4px}
+.example summary:focus-visible{outline-color:#84faff}
+#diagnostic h2{margin-bottom:16px}
+.lead{max-width:800px}
+.review{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;counter-reset:stage}
+.review li{border-top:2px solid #9fc8f8;padding-top:18px;counter-increment:stage}
+.review li:before{content:counter(stage,decimal-leading-zero);font-weight:bold;color:var(--blue)}
+.memo{background:#eff7ff}
+.briefing{background:white;border:1px solid var(--line)}
+.briefing dl{display:grid;grid-template-columns:auto 1fr;gap:14px 20px;margin:24px 0}
+dt{color:var(--blue);font-weight:bold}
+dd{margin:0;color:#344865}
+.briefing small{color:#526685}
+.engage details a{text-decoration:underline}
+@media(max-width:800px){
+.duo,.review{grid-template-columns:100%;gap:28px}
+
+.review p{margin-bottom:0}
+}
+@media(max-width:440px){
+.briefing dl{grid-template-columns:1fr;gap:4px}
+dd{margin-bottom:10px}
+.example summary{display:grid;grid-template-columns:1fr auto;gap:4px}
+.example small{margin:0;grid-row:2}
+.example summary:after{grid-area:1/2/3/3}
+}
+.practice-detail{border-bottom:1px solid var(--line)}
+.practice-detail h2{max-width:960px}
+.practice-detail ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%;padding:0;list-style:none;margin:0 0 30px}
+.practice-detail li{border-top:1px solid var(--line);padding:14px 0}
+.project-links{display:flex;align-items:baseline;gap:12px 28px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:700px){.practice-detail ul{grid-template-columns:1fr}}

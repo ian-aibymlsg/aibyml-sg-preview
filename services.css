@@ -1,0 +1,37 @@
+#practice-menu summary,main a:not(.btn),.practice-name{color:var(--blue)}
+.service-hero{background:radial-gradient(ellipse at 90% 110%,#bceffb,transparent 58%),linear-gradient(110deg,#fafcff,#e1efff)}
+.service-hero .wrap,#leadership .wrap,.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+
+.service-hero p,#leadership p{font-size:var(--lead);max-width:490px}
+.finder{padding:clamp(22px,3vw,42px);background:white;border-radius:18px;box-shadow:0 15px 48px #102f8110}
+.finder h2,#leadership h3{font-size:clamp(24px,2vw,32px);margin:0 0 22px}
+.finder a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.finder a:last-child{grid-template-columns:1fr auto;padding-bottom:0}
+.finder small,.practice-name small{font-size:13px;color:#526685;letter-spacing:1px}
+.practice-grid{gap:24px;align-items:stretch}
+.practice-grid article{display:flex;flex-direction:column;padding:clamp(24px,3vw,42px);scroll-margin-top:24px}
+.practice-grid article:target{border-color:var(--blue);box-shadow:0 0 0 3px #deedff}
+.practice-name{display:flex;gap:14px;font-weight:bold;align-items:baseline}
+.practice-grid h3{font-size:var(--subheading);margin:20px 0}
+.practice-grid article>p{margin-bottom:24px}
+.scope{margin-top:auto;padding:20px;background:#f1f7ff;border-radius:10px}
+.scope p,details p{margin-top:8px}
+.practice-grid details{padding:18px 0;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.practice-grid summary{cursor:pointer;display:flex;justify-content:space-between;font-weight:bold}
+.practice-grid summary:after{content:'+'}
+.practice-grid [open] summary:after{content:'−'}
+#leadership{background:linear-gradient(115deg,#081c53,#11378b);color:white}
+#leadership h2{margin-bottom:20px}
+#leadership p,#leadership .label{color:#daeeff}
+#leadership h3{color:white}
+#leadership .btn{margin-top:12px;color:var(--blue);background:white}
+@media(max-width:800px){
+.service-hero .wrap,#leadership .wrap,.practice-grid{grid-template-columns:100%;gap:28px}
+
+.finder a{gap:10px}
+}
+.practice-grid{grid-template-columns:1fr}
+.practice-grid article{display:grid;grid-template-columns:36% 1fr;gap:6%;border:0;border-top:1px solid var(--line);border-radius:0;padding-inline:0}
+.practice-grid .scope{margin-top:18px}
+.practice-grid article a[id]{display:block;margin-bottom:14px}
+@media(max-width:800px){.practice-grid article{grid-template-columns:1fr;gap:16px}}

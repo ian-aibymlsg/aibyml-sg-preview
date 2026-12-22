@@ -1,0 +1,19 @@
+.policy-head{background:linear-gradient(115deg,#f5faff,#eaf4ff 68%,#cff7ff);padding:clamp(44px,6vw,88px) 0}
+.policy-head p{margin:0}
+.policy{display:grid;grid-template-columns:26% minmax(0,1fr);gap:7%;padding-block:64px;align-items:start}
+.policy aside{position:sticky;top:110px}
+.policy aside a{display:block;padding:13px 0;border-bottom:1px solid #d5e2f6;font-size:16px}
+.policy .label{margin-bottom:16px}
+.policy article{max-width:76ch;overflow-wrap:anywhere}
+.policy section{padding:34px 0;border-bottom:1px solid #d5e2f6;scroll-margin-top:85px}
+.policy h2{font-size:clamp(25px,2.3vw,34px);line-height:1.18;margin:0 0 20px;letter-spacing:-.035em}
+.policy p,.policy li{color:#34496b;line-height:1.7}
+.policy li{margin-bottom:9px}
+.policy ul{padding-left:22px}
+.policy article a,.policy aside a:hover{text-decoration:underline;color:#173cc0}
+.policy details{padding:18px 22px;background:#eff6ff;border-left:3px solid #2541ce}
+.policy summary{font-weight:700;cursor:pointer}
+.policy .notice{font-size:14px;margin:32px 0}
+@media(max-width:800px),(max-height:510px){.policy{display:block;padding-block:36px}.policy aside{position:static;margin-bottom:30px}}
+.policy article span{font-size:inherit;line-height:inherit}
+.policy article p+p,.policy article p+div,.policy details p{margin-top:1em}

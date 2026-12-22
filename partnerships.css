@@ -1,0 +1,31 @@
+.part-hero{background:linear-gradient(110deg,#f7fbff,#eaf4ff 62%,#cff7ff);position:relative;overflow:hidden}
+.part-hero .wrap{position:relative}
+.part-hero p{font-size:var(--lead);max-width:min(55%,620px);margin:0 0 28px}
+.part-hero:before,.part-hero:after{content:"";position:absolute;top:50%;width:29vw;aspect-ratio:1;border-radius:50%;right:7%;transform:translateY(-63%);background:repeating-radial-gradient(circle,transparent 25% 27%,#1856ca 27.1% 27.45%,transparent 27.55% 29%);mask-image:radial-gradient(circle,black 69%,transparent 70%)}
+.part-hero:after{right:-3%;transform:translateY(-33%);filter:hue-rotate(-34deg)}
+#projects article{display:grid;grid-template-columns:32% 1fr;gap:6%;border:0;border-radius:0;border-top:1px solid #bcd2ed;padding:38px 0}
+#projects article:last-child{padding-bottom:0}
+.country{font-size:14px;color:var(--blue);font-weight:bold}
+#projects h3{margin:10px 0 0;font-size:clamp(26px,2.4vw,36px)}
+#projects h4{font-size:22px;line-height:1.23;letter-spacing:-.025em;margin:0 0 14px}
+#projects article p+p{margin-top:12px}
+#projects article a{display:inline-block;color:var(--blue);margin-top:18px}
+.method{background:#edf6ff}
+.method ol{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding:0;margin:0;list-style:none;counter-reset:phase}
+.method li{border-top:2px solid #99bff4;padding-top:18px;counter-increment:phase}
+.method li:before{content:counter(phase,decimal-leading-zero);color:var(--blue);font-weight:bold}
+.method h3{font-size:22px}
+.invitation{display:flex;align-items:center;justify-content:space-between;gap:26px}
+.invitation div{max-width:660px}
+.invitation h2{margin-bottom:18px}
+.invitation p{margin:0}
+.invitation a{flex:none}
+@media(max-width:1120px){.method ol{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){
+ .part-hero p{max-width:90%}
+ .part-hero:before,.part-hero:after{top:90%;opacity:.35}
+ #projects article{grid-template-columns:1fr;gap:18px;padding:26px 0}
+ .method ol{grid-template-columns:1fr 1fr}
+ .invitation{align-items:start;flex-direction:column}
+}
+@media(max-width:540px){.method ol{grid-template-columns:1fr}.part-hero p{max-width:100%}}
