@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise | AIBYML.SG</title>
+<meta name="description" content="Explore enterprise applications of AI agents in operations, decision support and customer engagement.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        clawix: {
+                            bg: '#ecfefc',
+                            indigo: '#090eb3',
+                            accent: '#008be9',
+                            sky: '#4fc4f1',
+                            muted: '#93a7d7',
+                            cta: '#0054c2',
+                            teal: '#1574a4',
+                            purple: '#aa5eda',
+                            active: '#17cad2',
+                            deep: '#060a1f'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.4s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+<meta name="robots" content="noindex">
+</head>
+<body class="bg-clawix-deep text-clawix-muted antialiased overflow-x-hidden">
+<div style="text-align:center;background:#081940;color:white;padding:6px;font-size:14px">Website preview · <a style="text-decoration:underline" href="https://www.aibyml.sg/">Visit the live site ↗</a></div>
+
+    <nav class="fixed w-full z-50 top-0 bg-clawix-deep/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img src="assets/aibyml_sg_icon_background.png" alt="AIBYML SG Logo" class="h-14 w-14 rounded-lg mr-3">
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="nav-link text-sm font-medium text-clawix-muted hover:text-clawix-active transition-colors">Home</a>
+                    <a href="product.html" class="nav-link text-sm font-medium text-clawix-muted hover:text-clawix-active transition-colors">Product</a>
+                    <a href="enterprise.html" class="nav-link text-sm font-medium text-white font-bold hover:text-clawix-active transition-colors">Enterprise</a>
+                    <a href="learn.html" class="nav-link text-sm font-medium text-clawix-muted hover:text-clawix-active transition-colors">Learn</a>
+                    <a href="insights.html" class="nav-link text-sm font-medium text-clawix-muted hover:text-clawix-active transition-colors">Latest insights</a>
+                    <a href="about.html" class="nav-link text-sm font-medium text-clawix-muted hover:text-clawix-active transition-colors">About Us</a>
+                    <div class="flex items-center space-x-4 ml-4 border-l border-white/10 pl-4">
+                        <a href="https://github.com/ian-aibymlsg/clawix" target="_blank" class="text-sm font-medium text-clawix-muted border border-white/20 hover:bg-white/5 hover:text-white px-4 py-2 rounded-lg transition-all">GitHub</a>
+                        <a href="enterprise.html" class="bg-clawix-active hover:opacity-90 text-clawix-deep px-5 py-2 rounded-lg text-sm font-medium transition-all">Get Started</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-clawix-muted hover:text-clawix-active focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-clawix-deep border-b border-white/10 absolute w-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 shadow-lg">
+                <a href="index.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-clawix-muted hover:bg-white/5 hover:text-clawix-active">Home</a>
+                <a href="product.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-clawix-muted hover:bg-white/5 hover:text-clawix-active">Product</a>
+                <a href="enterprise.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-white font-bold hover:bg-white/5 hover:text-clawix-active">Enterprise</a>
+                <a href="learn.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-clawix-muted hover:bg-white/5 hover:text-clawix-active">Learn</a>
+                <a href="insights.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-clawix-muted hover:bg-white/5 hover:text-clawix-active">Latest insights</a>
+                <a href="about.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-clawix-muted hover:bg-white/5 hover:text-clawix-active">About Us</a>
+            </div>
+        </div>
+    </nav>
+
+<main class="pt-20">
+    <div class="pt-16">
+        <div class="bg-clawix-deep py-20 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-block px-4 py-1 rounded-full bg-white/5 text-clawix-active text-sm font-bold mb-4 border border-white/10">AIBYML.SG Enterprise</div>
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">Governed Growth for Private & Public Sectors</h1>
+                <p class="text-xl text-clawix-muted max-w-3xl mx-auto">Transformation you can trust, backed by regional compliance (PDPA) and strict operational governance.</p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-8 border border-white/10 rounded-2xl bg-white/5 hover:border-clawix-indigo transition-colors">
+                    <div class="mx-auto w-16 h-16 bg-clawix-cta/10 text-clawix-cta rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Operations</h3>
+                    <p class="text-clawix-muted">Streamline workflows and slash costs with AI-enabled automation tailored to your unique business procedures.</p>
+                </div>
+
+                <div class="text-center p-8 border border-white/10 rounded-2xl bg-white/5 hover:border-clawix-active transition-colors">
+                    <div class="mx-auto w-16 h-16 bg-clawix-active/10 text-clawix-active rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Decision Support</h3>
+                    <p class="text-clawix-muted">Empower your team with real-time, AI-driven insights for faster, sharper, and more informed strategic choices.</p>
+                </div>
+
+                <div class="text-center p-8 border border-white/10 rounded-2xl bg-white/5 hover:border-clawix-sky transition-colors">
+                    <div class="mx-auto w-16 h-16 bg-clawix-sky/10 text-clawix-sky rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Customer Engagement</h3>
+                    <p class="text-clawix-muted">Transform generic interactions into brand loyalty through highly personalized, intelligent conversational tools.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 Pillars of Trust -->
+        <div class="bg-clawix-deep py-20 border-t border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h3 class="text-3xl font-bold text-white mb-4">The 4 Pillars of Trust</h3>
+                    <p class="text-lg text-clawix-muted max-w-3xl mx-auto">We deploy AI with a strict, multi-layered governance framework to ensure maximum security and compliance.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-clawix-cta font-bold text-xl mb-3">01. Legal</div>
+                        <h4 class="font-bold text-white mb-2">Contracts & Compliance</h4>
+                        <p class="text-sm text-clawix-muted">Compliance-first contracts mapped strictly to PDPA, GDPR, and the incoming EU AI Act.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-clawix-active font-bold text-xl mb-3">02. Technical</div>
+                        <h4 class="font-bold text-white mb-2">Secure Quality Gates</h4>
+                        <p class="text-sm text-clawix-muted">Containerized isolation, RBAC, and immutable audit logs built into the core infrastructure.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-clawix-purple font-bold text-xl mb-3">03. Operational</div>
+                        <h4 class="font-bold text-white mb-2">Human-in-the-Loop</h4>
+                        <p class="text-sm text-clawix-muted">Accountable review gates ensuring high-stakes AI decisions always require human approval.</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-clawix-sky font-bold text-xl mb-3">04. Policy</div>
+                        <h4 class="font-bold text-white mb-2">Ethical Usage</h4>
+                        <p class="text-sm text-clawix-muted">Guided by a Responsible AI Charter that aligns system behavior with your corporate values.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <a href="mailto:askus@aibyml.sg" class="inline-flex items-center bg-clawix-active hover:opacity-90 text-clawix-deep px-8 py-4 rounded-xl text-lg font-medium transition-all">
+                Contact Sales & Consulting
+            </a>
+        </div>
+    </div>
+</main>
+
+    <footer class="bg-clawix-deep border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-8 mb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="font-bold text-white mb-4">AIBYML.SG</h4>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Navigation</h4>
+                    <ul class="space-y-2 text-sm text-clawix-muted">
+                        <li><a href="index.html" class="hover:text-clawix-active">Home</a></li>
+                        <li><a href="product.html" class="hover:text-clawix-active">Product</a></li>
+                        <li><a href="enterprise.html" class="hover:text-clawix-active">Enterprise</a></li>
+                        <li><a href="learn.html" class="hover:text-clawix-active">Learn</a></li>
+                        <li><a href="work.html" class="hover:text-clawix-active">Our Track Record</a></li>
+                        <li><a href="partnerships.html" class="hover:text-clawix-active">Our partners</a></li>
+                        <li><a href="insights.html" class="hover:text-clawix-active">Latest insights</a></li>
+                        <li><a href="about.html" class="hover:text-clawix-active">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-sm text-clawix-muted flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2027 AIBYML SG PTE. LTD. · UEN 202506386R · <a href="contact.html#office">Singapore office &amp; map</a></p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="privacy.html" class="hover:text-clawix-active">Privacy Policy</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

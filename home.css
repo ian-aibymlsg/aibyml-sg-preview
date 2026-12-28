@@ -264,3 +264,7 @@ nav [aria-current=page]{color:var(--blue)}
 #send-form button{margin-top:14px}
 #send-form button:disabled{opacity:.65;cursor:default}
 .brief #status{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+
+nav > a[href="insights.html"]{display:inline-flex;align-items:center;gap:6px;color:var(--blue);white-space:nowrap}
+nav > a[href="insights.html"]::before{content:"";width:7px;height:7px;border-radius:50%;background:#087abe;box-shadow:0 0 0 3px #e1f4ff}
+nav > a[href="insights.html"]:hover{text-decoration:underline;text-underline-offset:4px}

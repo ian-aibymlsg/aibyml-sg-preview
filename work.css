@@ -8,8 +8,8 @@ main a:not(.btn){color:var(--blue)}
 .orbit:after{inset:14% -34%;border:1px solid #148fdd98;background:none;transform:rotate(-35deg);mask-image:radial-gradient(ellipse 30% 70%,transparent 98%,black 100%)}
 .orbit strong{font-size:clamp(58px,7vw,108px);color:#86f6ff;letter-spacing:-.07em;line-height:1.1}
 .orbit b{font-size:clamp(14px,1.35vw,20px);line-height:1.35}
-.facts{display:flex;align-items:center;justify-content:space-around;gap:20px;padding:32px 0;border-bottom:1px solid var(--line)}
-.facts div{display:flex;align-items:center;gap:16px;font-weight:bold}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:20px;padding:32px 0;border-bottom:1px solid var(--line)}
+.facts div{display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:bold}
 .facts strong{color:var(--blue);font-size:clamp(36px,4vw,62px);letter-spacing:-.05em;line-height:1}
 main h2{max-width:860px;margin-bottom:24px}
 .sectors,.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:38px 0 0;padding:0;list-style:none}
@@ -43,9 +43,11 @@ main h2{max-width:860px;margin-bottom:24px}
 @media(max-width:800px){
  .work-pair,.triptych{grid-template-columns:100%;gap:30px}
  .orbit{width:190px;margin:20px 0 26px}
- .facts{align-items:start;text-align:center;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+ .facts{grid-template-columns:repeat(2,1fr);gap:24px 12px}
  .facts div{flex-direction:column;gap:8px;font-size:14px}
  .triptych h3{margin:6px 0 12px}
 }
 @media(max-width:550px){.sectors{grid-template-columns:1fr;gap:24px}.orbit{width:170px}.facts div{font-size:13px}main .btn{padding-inline:14px}}
 @media(min-width:1021px){#milestones .journey{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
